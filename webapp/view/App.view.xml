@@ -1,0 +1,20 @@
+<mvc:View controllerName="demo.discount.discount.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+        <Page title="Discount App">
+            <content>
+                <VBox class="sapUiSmallMargin">
+                 <Label text="Enter Amount" />
+                    <Label text="Enter Amount"/>
+                    <Input id="amount" placeholder="Enter Amount"/>
+                    <Label text="Enter Dicount percentage"/>
+                    <Input id="discount" placeholder="Enter Discount"/>
+                    <Button text="Price" press="onDiscount" class="smallUiSmallMarginTop"/>
+                    <Text id="resultText" class="smallUiSmallMarginTop"/>
+
+                </VBox>
+            </content>
+        </Page>
+    </App>
+</mvc:View>
